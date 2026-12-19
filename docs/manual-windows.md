@@ -17,15 +17,16 @@ internet connection and without an account.
 6. [Enter scores (Gradesheet)](#6-enter-scores-gradesheet)
 7. [One student's grades (Student Grade)](#7-one-students-grades-student-grade)
 8. [Attendance](#8-attendance)
-9. [Seating](#9-seating)
-10. [Reports and exports](#10-reports-and-exports)
-11. [Final grades (Summary)](#11-final-grades-summary)
-12. [Printing, paper size and PDF](#12-printing-paper-size-and-pdf)
-13. [Back up and restore](#13-back-up-and-restore)
-14. [Updates](#14-updates)
-15. [Where your data is kept](#15-where-your-data-is-kept)
-16. [How grades are calculated](#16-how-grades-are-calculated)
-17. [Troubleshooting](#17-troubleshooting)
+9. [Check in with phones](#9-check-in-with-phones)
+10. [Seating](#10-seating)
+11. [Reports and exports](#11-reports-and-exports)
+12. [Final grades (Summary)](#12-final-grades-summary)
+13. [Printing, paper size and PDF](#13-printing-paper-size-and-pdf)
+14. [Back up and restore](#14-back-up-and-restore)
+15. [Updates](#15-updates)
+16. [Where your data is kept](#16-where-your-data-is-kept)
+17. [How grades are calculated](#17-how-grades-are-calculated)
+18. [Troubleshooting](#18-troubleshooting)
 
 ## 1. Install
 
@@ -56,7 +57,7 @@ the same choice.
 | **Dashboard** | Create, edit, archive and open classes |
 | **Gradesheet** | Add score columns and type in scores |
 | **Student Grade** | See one student's scores and grades |
-| **Attendance** | Record who was present, late, absent or excused |
+| **Attendance** | Record who was present, late, absent or excused, by hand or with students' phones |
 | **Seating** | Draw the room and seat the students |
 | **Reports** | Export to Excel/CSV and print rosters and receipts |
 | **Summary** | See and print Midterm, Final-Term and Final Semestral grades |
@@ -163,7 +164,86 @@ Student Grade page.
 
 ![Attendance page](images/windows/attendance.png)
 
-## 9. Seating
+## 9. Check in with phones
+
+Instead of calling names, you can let students check themselves in: you show a
+QR code on the projector, and each student scans it with their phone. The
+phones connect to your laptop's own Wi-Fi hotspot, so **no internet and no
+app** are needed, on your laptop or on the phones.
+
+### Before the first class
+
+- **Names:** students check in with their **first and last name**, so no
+  student numbers are needed. Capitals, accents and spaces don't matter
+  (*pena* finds *Peña*), and the first given name is enough (*Ana* finds
+  *Ana Marie*). Two students with the same first and last name can't check in
+  by phone: the list tells you, and you mark them by hand.
+- **Late cutoff:** check-ins more than **15 minutes** after you start are
+  marked **Late**. Change it in **Settings > General > Phone Check-in > Late
+  after (minutes)**; 0 never marks anyone late.
+
+### Each class
+
+1. On the **Attendance** page, choose the **Class** and **Session date** and
+   click **Open Session**.
+2. Click **Start Phone Check-in**. If your hotspot isn't on yet, ClassForge
+   asks you to turn it on, and goes on **by itself** as soon as it is:
+
+   1. Click **Open Hotspot Settings** in ClassForge's prompt (or open
+      **Settings > Network & internet > Mobile hotspot**).
+   2. Turn on **Mobile hotspot**.
+   3. Under **Properties**, note the **network name** and **password** and
+      write them on the board.
+
+   Windows lets **8 phones** join its hotspot at a time. That's enough: each
+   student checks in in a few seconds, and the page tells them to turn off
+   Wi-Fi so the next ones can join. A class of 60 is done in about 3 to 6
+   minutes.
+
+   If your students are already on the same Wi-Fi as your laptop (for example
+   the school's), click **Use Another Wi-Fi Network** instead.
+3. A window with only the **QR code** opens. Put it on the projector.
+   The QR window always stays on top of other windows, so it stays on the projector while you work in other apps. Resize it as you like; **F11** fills the screen and **Esc** goes back.
+4. Students join the hotspot, open their phone's **camera** and scan the code.
+   The first time, they type their first and last name as on the class list;
+   the phone remembers it, so from then on scanning is all they do. The page follows the phone's light or
+   dark look.
+5. Watch the card above the student list: it counts check-ins and lists each
+   one as it comes in, with any refused tries. The marks in the list change by
+   themselves.
+6. Click **Stop Phone Check-in** when everyone is in (closing the QR window
+   does the same). The session stays open, so you can mark the rest by hand,
+   for example **Absent**.
+
+![The prompt to turn on the hotspot](images/windows/checkin-hotspot.png)
+
+![Phone check-in running: the count, the check-ins and refused tries](images/windows/checkin-running.png)
+
+![The QR code window for the projector](images/windows/checkin-qr.png)
+
+**The first time** you start phone check-in, Windows Security asks whether
+ClassForge may communicate on networks. Tick **both Private and Public
+networks** (the hotspot counts as a public network), then click **Allow
+access**. Windows asks for an administrator's password if your account isn't
+one. If you clicked Cancel by mistake, open **Windows Security > Firewall &
+network protection > Allow an app through firewall > Change settings**, find
+**ClassForge** and tick both **Private** and **Public**.
+
+### Keeping it fair
+
+- **The code changes every 15 seconds**, so a photo of it sent to a friend
+  outside the room stops working within half a minute.
+- **One phone per student:** each student can only check in from the phone
+  they first used, and a phone can check in only one student. A student who
+  tries from another phone appears in the list with **Release Phone**: click
+  it if they really changed phones, and their next phone becomes theirs.
+  **Settings > General > Phone Check-in > Release All…** frees every phone,
+  for example at the start of a new semester.
+- A student already marked **Present**, **Late** or **Excused** keeps that mark.
+- Phone check-in works only while ClassForge is open and the button says
+  **Stop Phone Check-in**.
+
+## 10. Seating
 
 1. Choose the **Class**, then click **New Layout** and name it (for example the
    room number). A class can have several layouts.
@@ -179,7 +259,7 @@ Seats with a student are highlighted; a **+** marks an empty seat.
 
 ![Seating chart with students in their seats](images/windows/seating.png)
 
-## 10. Reports and exports
+## 11. Reports and exports
 
 On the **Reports** page, for the chosen class and period:
 
@@ -197,7 +277,7 @@ On the **Reports** page, for the chosen class and period:
 
 ![Reports page](images/windows/reports.png)
 
-## 11. Final grades (Summary)
+## 12. Final grades (Summary)
 
 The Summary page shows the Midterm, Final-Term and Final Semestral grades side
 by side, with each student's remark (**PASSED**, **FAILED**, **INC** and so on).
@@ -210,7 +290,7 @@ by side, with each student's remark (**PASSED**, **FAILED**, **INC** and so on).
 
 ![Summary page](images/windows/summary.png)
 
-## 12. Printing, paper size and PDF
+## 13. Printing, paper size and PDF
 
 Every printed report opens in a **print preview** first, exactly as it will
 print: page through it, zoom, change the paper, then print or save it as PDF.
@@ -235,7 +315,7 @@ saves as PDF. Use the zoom slider, **Fit Page** or **Fit Width** to zoom.
 
 ![Settings, Print tab: paper size and letterhead images](images/windows/settings-print.png)
 
-## 13. Back up and restore
+## 14. Back up and restore
 
 Back up regularly, for example at the end of each week and before the end of
 the term, and copy the backup to a flash drive or cloud folder.
@@ -251,7 +331,7 @@ A backup made on Windows can be restored on Linux, and the other way around.
 
 ![Settings, Backup tab](images/windows/settings-backup.png)
 
-## 14. Updates
+## 15. Updates
 
 ClassForge checks for a new version **once a week** when it starts, if the
 computer is online. It says something only when there is an update. You can
@@ -269,7 +349,7 @@ nothing is installed and your current version keeps working.
 
 ![Settings, About tab with Check for Updates and the data folders](images/windows/settings-about.png)
 
-## 15. Where your data is kept
+## 16. Where your data is kept
 
 | What | Where |
 | --- | --- |
@@ -282,7 +362,7 @@ has **Open Folder** buttons for both folders.
 Everything is in that one database file. Uninstalling ClassForge does not delete
 it.
 
-## 16. How grades are calculated
+## 17. How grades are calculated
 
 - Each period (Midterm, Final-Term) has four categories: quizzes (or quizzes and
   practical examination for Lec-Lab), class participation, project and
@@ -296,7 +376,7 @@ it.
 - Grades are calculated with exact whole numbers, so there are no rounding
   surprises.
 
-## 17. Troubleshooting
+## 18. Troubleshooting
 
 - **A printout comes out small or cut off:** check that the paper in the
   preview matches the paper in the printer (A4 or Long), then print again.
@@ -307,6 +387,13 @@ it.
   blank on the Gradesheet.
 - **The PDF class list doesn't import:** it is probably a scanned image. Export
   the list from the registrar's system as CSV or Excel instead.
+- **Phones join the hotspot but the page doesn't open:** phones often warn
+  that the hotspot has *no internet*; tell students to **stay connected**
+  anyway. If it still doesn't open, check the firewall (see *Check in with
+  phones*). Students can also type the address shown on the Attendance page
+  into the browser.
+- **"The port is in use":** another program uses the same port. Choose
+  another in **Settings > General > Phone Check-in > Port** (for example 8090).
 - **Moving to a new computer:** make a backup, install ClassForge on the new
   computer, and use **Restore…** with that backup.
 
