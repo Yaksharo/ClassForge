@@ -94,16 +94,35 @@ Open **Settings** and fill in, once:
 ## 4. Classes (Dashboard)
 
 Click **New Class** and fill in the subject code, title, section, academic year
-and term, then choose the grading scheme:
+and term, then choose the grading scheme. Two come with ClassForge:
 
-- **Lec-Lab**: lecture and laboratory parts.
-- **Pure Lecture**: lecture only.
+- **Lecture-Laboratory**: Quizzes / Practical Examination 20%, Class
+  Participation 25%, Project / Assignment 25%, Period Examination 30%.
+- **Pure Lecture**: 30%, 15%, 15% and 40% for the same four categories.
 
 The scheme is set for the whole semester: Midterm and Final-Term always use the
 same one. Each class card shows its section, year and number of students. Use
 the **⋮** menu on a card to edit the class or **archive** it at the end of the
 semester. Archived classes leave the Dashboard but are kept; restore or delete
 them in **Settings > Archived**.
+
+**Active school year.** Once you have classes from more than one school year,
+choose the **Active school year** at the top of the Dashboard. Only that year's
+classes can be opened; the others are greyed out, with a button to make their
+year active. **All years** keeps every class open.
+
+**Your own grading schemes.** In **Settings > Grading > Grading Schemes** you
+can edit a scheme or make a new one: rename its categories, change their
+weights (they must total 100%), add or remove categories (up to eight), say
+what each category's columns are called ("Quiz" makes Quiz 1, Quiz 2) and how
+many columns it may have per term. A changed or new scheme is only used by
+classes you create afterwards; classes that already use a scheme keep theirs.
+
+**Changing a class's scheme.** Choose **Change Grading Scheme…** in the class's
+**⋮** menu. Pick the new scheme and, for each of the class's categories, the
+category its columns move to. Every student's Midterm, Final-Term and semester
+grade is shown before and after; nothing changes until you click **Change
+Scheme**. Scores are kept: they move with their columns.
 
 ![The Dashboard with three classes](images/linux/dashboard.png)
 
@@ -144,6 +163,62 @@ Good to know:
   carries over to the Final-Term.
 
 ![Gradesheet with quizzes and activities](images/linux/gradesheet.png)
+
+### Ask Sir Kuz and Sir Kit (preview)
+
+The round button in the bottom-right corner of every page opens the class
+assistant, which has two helpers:
+
+- **Sir Kuz · Records** finds what you need in your class records: missing
+  scores, attendance, class standing, imports and how-to help. Answers come
+  straight from ClassForge's data.
+- **Sir Kit · Writing** turns Sir Kuz's findings into messages you can post:
+  reminders, announcements, student notes and class summaries. Always review
+  a draft before sending it.
+
+You don't choose between them: each reply shows who answered. Neither one can
+change a grade or send anything.
+
+You don't need to open a class or pick a term first. Questions cover every
+class and both terms unless you name a term, subject, section or column ("this
+class" means the class chosen in the class list). Ask things like:
+
+- *In which sections are there missing quizzes, activities, projects and exams?
+  List the term, subject, section and student.*
+- *Sino kulang sa quiz?*
+- *Who is failing in CT102?* · *Who has 3 or more absences?*
+- *Draft reminders for missing scores.* · *Write an attendance warning.*
+- *How are my classes doing?*
+- *Where do I set the passing percentage?*
+
+Missing scores are listed by term, subject, section and student. A blank
+score counts as missing. Excused (EX) and N/A scores don't, and students
+marked NA, UD or OD for the term are left out. Each section has a link that
+opens its Gradesheet with that class and term chosen; how-to answers have
+links to the right page or Settings tab. Links only open pages.
+
+Drafts name the students and use the numbers from your records. Read a draft,
+change it if you like, and use **Copy draft** to paste it into your group chat
+yourself. **Friendly**, **Formal**, **Shorter** and **Rewrite** word it again.
+
+**Import from the chat.** Use the paperclip, or drop a PDF, Excel or CSV class
+list on the chat. Sir Kuz reads it, works out the subject, section and school
+year, and finds the class (or proposes a new one for each section). Choose
+**Review and import** to open Import Students with the list filled in; nothing
+is added until you choose Import there.
+
+**The panel and the window.** The panel forgets its chat when you close it.
+The window button at the top right of the panel opens the assistant in its own
+window, which keeps every chat, even after you close ClassForge. Delete one
+message with its trash button, or everything with **Delete history**.
+
+While the panel or the window is open, a small language model runs on this
+computer to help with unclear questions and the wording of drafts. It works
+without the internet, runs in a separate, locked-down process that can't open
+your ClassForge data, and stops when you close both. The names and numbers
+always come from your records. If the model can't run (for example on a
+processor without AVX), the assistant says so and answers from its built-in
+rules; drafts then use templates.
 
 ## 7. One student's grades (Student Grade)
 
@@ -305,6 +380,16 @@ size**. To use the other paper for one print only, change it in the preview's
 paper list: the report is laid out again at once (Long paper fits more rows on
 each page), and Settings keeps its own choice.
 
+**Fitting one page:** the class roster, acknowledgment receipts and weekly
+attendance spread their rows over the whole space between the letterhead and
+the footer, so a class of up to about 45 to 50 students prints on one page.
+Rows get shorter for a large class (the text a little smaller, never larger),
+and only a larger class runs onto a second page. Every other row is lightly
+shaded so a row is easy to follow across the page. Weekly attendance prints
+upright or sideways, whichever takes fewer pages: a week for a large class
+fits upright, and a month for a small class fits sideways. A blank attendance
+cell means no record. The seating chart stretches across the whole page.
+
 ![Print preview of a class roster on A4 paper](images/linux/print-preview-a4.png)
 
 ![The same roster on Long (8.5 × 13 in) paper](images/linux/print-preview-long.png)
@@ -361,19 +446,26 @@ into your home folder (for example `~/Applications`) and try again.
 | --- | --- |
 | Database (all classes, grades, attendance, seating) | `~/.local/share/classforge/classforge.db` |
 | Backups | `~/.local/state/classforge/backups` |
+| Assistant window chats | `~/.local/share/classforge/assistant-history.json` |
 
 Folders starting with a dot are hidden: press **Ctrl+H** in the file manager to
 see them. Settings > About has **Open Folder** buttons for both folders.
 
-Everything is in that one database file. Uninstalling ClassForge does not delete
-it.
+Everything is in that one database file; the assistant's saved chats are kept
+apart from it. Uninstalling ClassForge does not delete them.
+
+**Settings > Storage** frees space: **Clear chat history** deletes the
+assistant window's saved chats, and **Clean cache and temporary files** deletes
+downloaded updates, caches and leftover temporary files. Each says how much
+space it frees and asks first. Neither touches your database, backups, photos,
+exports or settings.
 
 ## 17. How grades are calculated
 
-- Each period (Midterm, Final-Term) has four categories: quizzes (or quizzes and
-  practical examination for Lec-Lab), class participation, project and
-  examination. Each category's scores are turned into a percentage and weighted
-  by the class's scheme.
+- Each period (Midterm, Final-Term) has the categories of the class's grading
+  scheme; the two that come with ClassForge have four: quizzes / practical
+  examination, class participation, project and examination. Each category's
+  scores are turned into a percentage and weighted by the class's scheme.
 - The weighted total is the **initial grade** (a percentage). The conversion
   table in Settings > Grading turns it into a grade from **1.00** to **5.00**.
   The Final Semestral grade combines both periods.
