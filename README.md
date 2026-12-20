@@ -51,7 +51,7 @@ are kept.
 
 | Page | What you do there |
 | --- | --- |
-| **Dashboard** | Create, edit, archive and open classes (Lec-Lab or Pure Lecture) |
+| **Dashboard** | Create, edit, archive and open classes, with your own grading schemes |
 | **Gradesheet** | Add quizzes, activities, projects and the exam; enter scores; grades update live |
 | **Student Grade** | One student's scores, grades and attendance |
 | **Attendance** | Daily sessions (Present, Late, Absent, Excused), phone check-in by QR code, and a printable weekly sheet |
