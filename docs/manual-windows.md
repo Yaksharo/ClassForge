@@ -204,10 +204,7 @@ year, and finds the class (or proposes a new one for each section). Choose
 **Review and import** to open Import Students with the list filled in; nothing
 is added until you choose Import there.
 
-**The panel and the window.** The panel forgets its chat when you close it.
-The window button at the top right of the panel opens the assistant in its own
-window, which keeps every chat, even after you close ClassForge. Delete one
-message with its trash button, or everything with **Delete history**.
+**The panel and the window.** Each time you open the panel it starts a new chat. When you close it, that chat is saved, and the next time the panel opens it starts afresh. The window button at the top right of the panel opens the assistant in its own window and carries on the chat there. Like the Claude app, the window lists your earlier chats on the left, newest first: choose one to read it or carry it on, use **New chat** (Ctrl+N) to start another, or type in **Search chats** to find one. Chats are kept even after you close ClassForge. Delete one message with its trash button, a whole chat with the trash button beside it in the list, or every chat with **Delete all chats**.
 
 While the panel or the window is open, a small language model runs on this
 computer to help with unclear questions and the wording of drafts. It works
