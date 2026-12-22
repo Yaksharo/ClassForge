@@ -58,7 +58,7 @@ are kept.
 | **Seating** | Named room layouts with seats, desk and board; print the seating chart |
 | **Reports** | Export the gradesheet (Excel) and attendance (CSV); print rosters and acknowledgment receipts |
 | **Summary** | Midterm, Final-Term and Final Semestral grades; print the grade sheets for signing |
-| **Import Students** | Bring in a class list from CSV, Excel or the registrar's PDF |
+| **Import Students** | Bring in a class list from the registrar's PDF, Excel, LibreOffice or CSV |
 | **Settings** | Signatories, grade table, paper size, letterhead images, backup and restore, updates |
 
 ### Phone check-in

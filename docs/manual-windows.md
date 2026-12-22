@@ -126,15 +126,24 @@ Scheme**. Scores are kept: they move with their columns.
 ## 5. Add students (Import Students)
 
 1. Choose the **Class**.
-2. Click **Choose File…** and pick a class list: a **CSV** or **Excel (XLSX)**
-   file with a *Name* column (and optionally *Student Number*), or the
-   registrar's **PDF** class list (a text PDF, not a scanned picture).
+2. Click **Choose File…** and pick a class list: the registrar's **PDF** (a
+   text PDF, not a scanned picture), or an **Excel** (XLSX or XLS),
+   **LibreOffice** (ODS) or **CSV** file. The headings can be worded in many
+   ways, and names can be in one column or several.
 3. Click **Validate**. ClassForge shows every row it found, and marks problems
    such as duplicates and students already enrolled.
 4. Tick the students to enroll and click **Import**.
 
 A recognized registrar PDF can go straight to its own class, or create the class
-for you. Names are written *Surname, Given names M.I.*
+for you: check its details first, as some PDFs cut long subject titles short.
+Names are written *Surname, Given names M.I.* Only names and student numbers are
+imported, not phone numbers or emails.
+
+**When a list is unclear.** ClassForge doesn't guess. It asks what each column
+holds: choose *Name*, or *Last Name* and *First Name*, then use these columns.
+Or ask **Sir Kuz to sort the list**: the assistant reads it and, when it has
+several sections, makes an import for each. A warning above the students tells
+you when the list's own numbers skip one, so check that nobody is missing.
 
 ![Import Students page](images/windows/import.png)
 
@@ -198,7 +207,7 @@ Drafts name the students and use the numbers from your records. Read a draft,
 change it if you like, and use **Copy draft** to paste it into your group chat
 yourself. **Friendly**, **Formal**, **Shorter** and **Rewrite** word it again.
 
-**Import from the chat.** Use the paperclip, or drop a PDF, Excel or CSV class
+**Import from the chat.** Use the paperclip, or drop a PDF, Excel, ODS or CSV class
 list on the chat. Sir Kuz reads it, works out the subject, section and school
 year, and finds the class (or proposes a new one for each section). Choose
 **Review and import** to open Import Students with the list filled in; nothing
